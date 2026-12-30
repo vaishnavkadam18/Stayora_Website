@@ -1,7 +1,7 @@
 import express from "express"
 import listing from "../models/listing.mjs"
 import wrapAsync from "../utils/wrapAsync.js";
-import ExpressError from "../utils/expressErrors.js"
+import ExpressError from "../utils/expressErrors.js";
 import { listingSchema,} from "../schema.mjs"
 import { isLoggedIn, isOwner } from "../middleware.mjs";
 import Listing from "../models/listing.mjs";

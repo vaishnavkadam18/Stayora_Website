@@ -1,16 +1,17 @@
+
 {
   "name": "major_project",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Stayora - Luxury Vacation Rental Platform",
+  "main": "app.mjs",
   "scripts": {
-    "start": "node app.mjs"
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node app.mjs",
+    "dev": "nodemon app.mjs"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "dependencies": {
     "connect-flash": "^0.1.1",
     "cookie-parser": "^1.4.7",

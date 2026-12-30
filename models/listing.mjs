@@ -1,6 +1,9 @@
 import mongoose from "mongoose";
 const Schema = mongoose.Schema;
 import Review from "./reviews.mjs";
+import Joi from "joi";
+
+
 
 const listingSchema = new Schema({
     title: {
